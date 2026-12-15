@@ -5,43 +5,47 @@
     "name": "IESF WEC 2026 Women",
     "duration": { "start": "2026-12-15", "end": "2026-12-20" },
     "links": [{ "name": "IESF", "url": "https://iesf.org/events/wec-2026" }],
-    "tags": ["impact"],
+    "tags": ["impact", "lan"],
     "participants": [{ "shorthand": "nlw", "lineup": { "roster": "nlw-2026" } }],
     "brackets": [
         {
-            "slug": "s1",
-            "name": "Group Stage",
-            "tags": ["lan"],
-            "matches": [
+            "slug": "s1--group-stage",
+            "brackets": [
                 {
-                    "id": 1,
-                    "date": "2026-12-15",
-                    "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Poland Women" } },
-                    "maps": []
-                },
-                {
-                    "id": 2,
-                    "date": "2026-12-15",
-                    "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Australia Women" } },
-                    "maps": []
-                },
-                {
-                    "id": 3,
-                    "date": "2026-12-16",
-                    "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "South Africa Women" } },
-                    "maps": []
-                },
-                {
-                    "id": 1,
-                    "date": "2026-12-16",
-                    "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Kyrgyzstan Women" } },
-                    "maps": []
-                },
-                {
-                    "id": 1,
-                    "date": "2026-12-17",
-                    "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Brazil Women" } },
-                    "maps": []
+                    "slug": "gb",
+                    "name": "Group B",
+                    "matches": [
+                        {
+                            "id": 1,
+                            "date": "2026-12-15",
+                            "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Poland Women" } },
+                            "maps": []
+                        },
+                        {
+                            "id": 3,
+                            "date": "2026-12-15",
+                            "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Australia Women" } },
+                            "maps": []
+                        },
+                        {
+                            "id": 4,
+                            "date": "2026-12-16",
+                            "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "South Africa Women" } },
+                            "maps": []
+                        },
+                        {
+                            "id": 5,
+                            "date": "2026-12-16",
+                            "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Kyrgyzstan Women" } },
+                            "maps": []
+                        },
+                        {
+                            "id": 6,
+                            "date": "2026-12-17",
+                            "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Brazil Women" } },
+                            "maps": []
+                        }
+                    ]
                 }
             ]
         }
