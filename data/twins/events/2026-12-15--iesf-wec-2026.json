@@ -10,9 +10,40 @@
     "brackets": [
         {
             "slug": "s1",
-            "name": "Finals",
+            "name": "Group Stage",
             "tags": ["lan"],
-            "brackets": []
+            "matches": [
+                {
+                    "id": 1,
+                    "date": "2026-12-15",
+                    "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Poland Women" } },
+                    "maps": []
+                },
+                {
+                    "id": 2,
+                    "date": "2026-12-15",
+                    "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Australia Women" } },
+                    "maps": []
+                },
+                {
+                    "id": 3,
+                    "date": "2026-12-16",
+                    "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "South Africa Women" } },
+                    "maps": []
+                },
+                {
+                    "id": 1,
+                    "date": "2026-12-16",
+                    "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Kyrgyzstan Women" } },
+                    "maps": []
+                },
+                {
+                    "id": 1,
+                    "date": "2026-12-17",
+                    "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Brazil Women" } },
+                    "maps": []
+                }
+            ]
         }
     ]
 }
