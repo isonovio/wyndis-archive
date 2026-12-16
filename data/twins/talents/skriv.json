@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schemas/talent.schema.json",
+    "slug": "skriv",
+    "nickname": "Skriv",
+    "name": "Harvey",
+    "nationalities": ["gb"],
+    "birthday": "1998-05-21",
+    "links": [
+        { "name": "Instagram", "url": "https://www.instagram.com/skrivcasts" },
+        { "name": "L.p.", "url": "https://liquipedia.net/counterstrike/Ne0kai" },
+        { "name": "Steam", "url": "https://steamcommunity.com/id/skrivcasts/" },
+        { "name": "Twitch", "url": "https://www.twitch.tv/skrivcasts" },
+        { "name": "Twitter", "url": "https://x.com/skrivcasts" },
+        { "name": "YouTube", "url": "https://www.youtube.com/@skrivcasts" }
+    ]
+}

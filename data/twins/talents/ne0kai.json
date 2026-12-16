@@ -1,0 +1,17 @@
+{
+    "$schema": "../../schemas/talent.schema.json",
+    "slug": "ne0kai",
+    "nickname": "Ne0kai",
+    "name": "Neo Caine",
+    "nationalities": ["gb"],
+    "birthday": "1999-12-28",
+    "links": [
+        { "name": "FACEIT", "url": "https://www.faceit.com/en/players/Ne0kai" },
+        { "name": "Instagram", "url": "https://www.instagram.com/neocaine" },
+        { "name": "L.p.", "url": "https://liquipedia.net/counterstrike/Ne0kai" },
+        { "name": "Steam", "url": "https://steamcommunity.com/id/Ne0kai/" },
+        { "name": "Twitch", "url": "https://www.twitch.tv/Ne0Kai" },
+        { "name": "Twitter", "url": "https://x.com/Ne0Kai" },
+        { "name": "YouTube", "url": "https://www.youtube.com/@Ne0kai" }
+    ]
+}
