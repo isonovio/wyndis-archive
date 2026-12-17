@@ -51,13 +51,27 @@
                             "id": 8,
                             "date": "2026-12-16",
                             "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "South Africa Women" } },
-                            "maps": []
+                            "maps": [
+                                {
+                                    "id": 1,
+                                    "map": "inf",
+                                    "result": "13:1",
+                                    "rewatches": [
+                                        {
+                                            "language": "en",
+                                            "casters": ["ne0kai", "skriv"],
+                                            "tags": ["official"],
+                                            "parts": [{ "link": { "url": "https://youtu.be/MR6CwyMcnbY", "name": "YouTube" }, "duration": "03:14:42-04:03:47" }]
+                                        }
+                                    ]
+                                }
+                            ]
                         },
                         {
                             "id": 11,
                             "date": "2026-12-16",
                             "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Kyrgyzstan Women" } },
-                            "maps": []
+                            "maps": [{ "id": 1, "map": "cch", "result": "13:4" }]
                         },
                         {
                             "id": 14,
