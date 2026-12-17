@@ -51,6 +51,7 @@
                             "id": 8,
                             "date": "2026-12-16",
                             "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "South Africa Women" } },
+                            "links": [{ "name": "IESF", "url": "https://iesf.gg/public/match/4415" }],
                             "maps": [
                                 {
                                     "id": 1,
@@ -71,12 +72,33 @@
                             "id": 11,
                             "date": "2026-12-16",
                             "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Kyrgyzstan Women" } },
+                            "links": [{ "name": "IESF", "url": "https://iesf.gg/public/match/4412" }],
                             "maps": [{ "id": 1, "map": "cch", "result": "13:4" }]
                         },
                         {
                             "id": 14,
                             "date": "2026-12-17",
                             "lineups": { "team1": { "shorthand": "nlw" }, "team2": { "name": "Brazil Women" } },
+                            "links": [{ "name": "IESF", "url": "https://iesf.gg/public/match/4414" }],
+                            "maps": [{ "id": 1, "map": "anc", "result": "12:16" }]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "slug": "s2--playoffs",
+            "links": [{ "name": "IESF", "url": "https://iesf.gg/public/event/284/sub/286?tab=stages&status=brackets" }],
+            "brackets": [
+                {
+                    "slug": "r1",
+                    "name": "Quarterfinals",
+                    "matches": [
+                        {
+                            "id": 3,
+                            "date": "2026-12-17",
+                            "lineups": { "team1": { "name": "France Women" }, "team2": { "shorthand": "nlw" } },
+                            "links": [{ "name": "IESF", "url": "https://iesf.gg/public/match/5221" }],
                             "maps": []
                         }
                     ]
