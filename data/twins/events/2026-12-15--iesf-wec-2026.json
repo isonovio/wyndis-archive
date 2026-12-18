@@ -99,6 +99,46 @@
                             "date": "2026-12-17",
                             "lineups": { "team1": { "name": "France Women" }, "team2": { "shorthand": "nlw" } },
                             "links": [{ "name": "IESF", "url": "https://iesf.gg/public/match/5221" }],
+                            "maps": [
+                                {
+                                    "id": 1,
+                                    "map": "d2",
+                                    "result": "1:13",
+                                    "rewatches": [
+                                        {
+                                            "language": "en",
+                                            "casters": ["ne0kai", "skriv"],
+                                            "tags": ["official"],
+                                            "parts": [{ "link": { "url": "https://youtu.be/u945Bc-O37M", "name": "YouTube" }, "duration": "03:48:45-04:22:45" }]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": 2,
+                                    "map": "anb",
+                                    "result": "9:13",
+                                    "rewatches": [
+                                        {
+                                            "language": "en",
+                                            "casters": ["ne0kai", "skriv"],
+                                            "tags": ["official"],
+                                            "parts": [{ "link": { "url": "https://youtu.be/u945Bc-O37M", "name": "YouTube" }, "duration": "04:32:41-05:30:12" }]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "r2",
+                    "name": "Semifinals",
+                    "matches": [
+                        {
+                            "id": 2,
+                            "date": "2026-12-18",
+                            "lineups": { "team1": { "name": "Poland Women" }, "team2": { "shorthand": "nlw" } },
+                            "links": [{ "name": "IESF", "url": "https://iesf.gg/public/match/5224" }],
                             "maps": []
                         }
                     ]
