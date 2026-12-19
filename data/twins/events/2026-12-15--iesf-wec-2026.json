@@ -139,7 +139,34 @@
                             "date": "2026-12-18",
                             "lineups": { "team1": { "name": "Poland Women" }, "team2": { "shorthand": "nlw" } },
                             "links": [{ "name": "IESF", "url": "https://iesf.gg/public/match/5224" }],
-                            "maps": []
+                            "maps": [
+                                {
+                                    "id": 1,
+                                    "map": "d2",
+                                    "result": "7:13",
+                                    "rewatches": [
+                                        {
+                                            "language": "en",
+                                            "casters": ["ne0kai", "skriv"],
+                                            "tags": ["official"],
+                                            "parts": [{ "link": { "url": "https://youtu.be/EtONM-6gKRI", "name": "YouTube" }, "duration": "00:15:28-01:10:53" }]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": 2,
+                                    "map": "inf",
+                                    "result": "13:16",
+                                    "rewatches": [
+                                        {
+                                            "language": "en",
+                                            "casters": ["ne0kai", "skriv"],
+                                            "tags": ["official"],
+                                            "parts": [{ "link": { "url": "https://youtu.be/EtONM-6gKRI", "name": "YouTube" }, "duration": "01:20:39-02:29:16" }]
+                                        }
+                                    ]
+                                }
+                            ]
                         }
                     ]
                 }
