@@ -1,23 +1,16 @@
 <script lang="ts">
-    import { allPlayers } from "$lib/types/player";
-    import { allTeams } from "$lib/types/team";
+    import { tokenizeText } from "$lib/types/text";
 
     interface Props { text: string }
     let { text }: Props = $props();
 </script>
 
 <div>
-    {#each text.match(/[\w$-]+|[^\w^$^-]+/g) as token}
-        {#if token.startsWith("$")}
-            {#if allPlayers.get(token.slice(1))}
-                <span class="proper">{allPlayers.get(token.slice(1))?.nickname}</span>
-            {:else if allTeams.get(token.slice(1))}
-                <span class="proper">{allTeams.get(token.slice(1))?.name}</span>
-            {:else}
-                {token}
-            {/if}
+    {#each tokenizeText(text) as token}
+        {#if token.isProper}
+            <span class="proper">{token.text}</span>
         {:else}
-            {token}
+            {token.text}
         {/if}
     {/each}
 </div>
